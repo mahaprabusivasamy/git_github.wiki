@@ -8,3 +8,6 @@
 
 ## CONNECT REMOTE REPO AND PUSH 
 ![image](https://github.com/mahaprabusivasamy/git_github/assets/115365595/c218764e-2494-4c08-9b34-ba942455d761)
+
+## GIT LOG - HISTORY
+![image](https://github.com/mahaprabusivasamy/git_github/assets/115365595/6de086ff-f97e-4f8e-beef-5ce2034b6635)
