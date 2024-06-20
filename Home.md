@@ -24,3 +24,5 @@
 ![image](https://github.com/mahaprabusivasamy/git_github/assets/115365595/90c8266c-9bcd-4d68-b245-4901554c65ed)
 ![Screenshot 2024-06-20 144602](https://github.com/mahaprabusivasamy/git_github/assets/115365595/d0bb60c4-68cb-4cb3-9566-8f1aa19b1667)
 
+## CREATE NEW BRANCH AND CHECKOUT
+![image](https://github.com/mahaprabusivasamy/git_github/assets/115365595/cd59aa2d-8b3f-4e18-8786-92f6a457f1fd)
