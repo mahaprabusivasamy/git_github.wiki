@@ -19,3 +19,9 @@
 
 ## BRANCH RULES && RESTRICTION 
 ![image](https://github.com/mahaprabusivasamy/git_github/assets/115365595/ae9cbb85-081a-4adb-b8fe-60b250854a1a)
+
+## BRANCH RULES TO STOP PULL REQUEST
+![image](https://github.com/mahaprabusivasamy/git_github/assets/115365595/510f0a19-1f3e-4774-9bc8-3e6336dd4934)
+
+![Screenshot 2024-06-20 144602](https://github.com/mahaprabusivasamy/git_github/assets/115365595/d0bb60c4-68cb-4cb3-9566-8f1aa19b1667)
+
