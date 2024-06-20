@@ -16,3 +16,6 @@
 
 ## CURRENT BRANCH - GIT BRANCH
 ![image](https://github.com/mahaprabusivasamy/git_github/assets/115365595/c977e521-0535-4fc2-bbe3-c3c26d21659b)
+
+## BRANCH RULES && RESTRICTION 
+![image](https://github.com/mahaprabusivasamy/git_github/assets/115365595/ae9cbb85-081a-4adb-b8fe-60b250854a1a)
